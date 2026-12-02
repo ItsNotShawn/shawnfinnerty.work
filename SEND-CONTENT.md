@@ -43,7 +43,7 @@ Files:
 Just say which one and what changes, for example:
 "Guitar Pedal: here's the cover photo and the schematic, and add a section on the dual distortion pedal."
 
-Projects currently on the site: Guitar Pedal Design, Writer Deck, PS1-Style Game Starter Asset, Stand Up App Concept, UF-KO, Siren Isle, Match Breakers, Detective Game, Cowboy Shooter, Electrical Wiring, Blender Animations, Video Work, Graphic Design, Photography, Music, Resume Memory, This Website.
+Projects currently on the site: Guitar Pedal Design, Writer Deck, PS1-Style Game Starter Asset, Stand Up App Concept, UF-KO, Siren Isle, Match Breakers, Detective Game, Cowboy Shooter, Electrical Wiring, Blender Animations, Video Work, Graphic Design, Photography, Music, Resume Memory, Block In, Free Budget Tool, This Website.
 
 ## Client work (freelance side)
 

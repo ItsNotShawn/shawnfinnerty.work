@@ -4,3 +4,7 @@
   desc: "Plan a painting in layers: shapes, paint mixes and order."
   url: /blockin/
   about: /portfolio/block-in/
+- name: "Free Budget Tool"
+  desc: "Budget by envelope: log spending in two taps, see what's left."
+  url: /budget/
+  about: /portfolio/free-budget-tool/
