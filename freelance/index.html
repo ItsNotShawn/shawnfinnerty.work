@@ -73,11 +73,12 @@ description: "Freelance creative and design, marketing and communications, and a
       </a>
       {% endfor %}
     </div>
-    <div class="quotes">
-      {% for c in clients limit: 2 %}{% if c.testimonial %}
-      <blockquote class="quote"><p>{{ c.testimonial }}</p><footer>{{ c.testimonial_by }}</footer></blockquote>
-      {% endif %}{% endfor %}
+    {%- assign featured_quotes = site.data.testimonials | where: "featured", true -%}
+    {% if featured_quotes.size > 0 %}
+    <div class="tcards">
+      {% for t in featured_quotes %}{% include testimonial-card.html t=t %}{% endfor %}
     </div>
+    {% endif %}
   </section>
 
   <section id="process" class="fl-section wrap">

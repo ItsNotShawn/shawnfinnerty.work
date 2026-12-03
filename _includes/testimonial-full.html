@@ -1,0 +1,13 @@
+{%- comment -%}
+  Full testimonial (client project page). Usage: {% include testimonial-full.html t=testimonial %}
+{%- endcomment -%}
+{%- assign t = include.t -%}
+<section class="tfull" id="testimonial" aria-label="Testimonial from {{ t.name | escape }}">
+  <h2 class="tfull__pull">&ldquo;{{ t.pull }}&rdquo;</h2>
+  <blockquote class="tfull__quote"><p>&ldquo;{{ t.quote }}&rdquo;</p></blockquote>
+  <p class="tfull__by"><strong>{{ t.name }}</strong><br>{{ t.role }}, {{ t.organization }}</p>
+  <div class="tfull__meta">
+    {% if t.services %}<ul class="svc-tags">{% for s in t.services %}<li>{{ s }}</li>{% endfor %}</ul>{% endif %}
+    <p class="tfull__project">{% if t.project %}{{ t.project }}{% endif %}{% if t.project and t.date %} &middot; {% endif %}{{ t.date }}</p>
+  </div>
+</section>

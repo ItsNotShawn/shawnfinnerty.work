@@ -20,7 +20,8 @@ description: "Freelance client projects and testimonials from Shawn Finnerty, a 
         <p>{{ c.summary }}</p>
         {% if svc.size > 0 %}<ul class="svc-tags">{% for s in svc %}<li>{{ s }}</li>{% endfor %}</ul>{% endif %}
       </a>
-      {% if c.testimonial %}<blockquote class="quote"><p>{{ c.testimonial }}</p><footer>{{ c.testimonial_by }}</footer></blockquote>{% endif %}
+      {%- assign cq = site.data.testimonials | where: "client", c.slug | first -%}
+      {% if cq %}{% include testimonial-card.html t=cq %}{% endif %}
     </article>
     {% endfor %}
   </div>

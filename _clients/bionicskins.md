@@ -9,8 +9,6 @@ client_site: https://bionicskins.com
 summary: "A 3D process animation, a search and social audit, and ongoing social media for a Boston prosthetics startup."
 client_about: "A Boston-area startup making a custom prosthetic socket-and-liner system for people with below-knee amputations."
 # image: /images/clients/bionicskins/cover.jpg
-# testimonial: "..."     # their own words, once they send one
-# testimonial_by: "Name, Title, BionicSkins"
 works:
   - title: "3D process animation"
     service: "Creative & Design"

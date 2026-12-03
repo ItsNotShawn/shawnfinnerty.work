@@ -1,0 +1,27 @@
+# Client testimonials. One entry per quote; the layouts read everything from here.
+#
+# Rules (see CLAUDE.md): the client's own words, word for word, and only once they're OK being named.
+# A personal recommendation stays personal: name, role and organization as plain text, no client logos.
+#
+#   id:        unique short name
+#   client:    file name of the client page in _clients/ (without .md). The full testimonial shows on that page,
+#              and the "See the project" link appears automatically once that page is published.
+#   pull:      short pull quote, an exact sentence from the full quote
+#   quote:     the full quote, word for word
+#   name / role / organization: credit, exactly as the client wrote it
+#   project:   project name shown with the full testimonial
+#   date:      when the project happened, as text
+#   services:  tags shown with the full testimonial
+#   featured:  true = show the quote card on the freelance homepage
+
+- id: msef-rebekah-stendahl
+  client: msef
+  featured: true
+  pull: "At every turn, he asked great questions, adjusted as needed, and showed enthusiasm for the work."
+  quote: "I reached out to Shawn to work on a contract basis for a project that needed organization and design. While we had a skeletal plan for a curriculum module for teachers and students, there were a number of missing components and the design was not user friendly. Shawn was able to review materials, identify gaps, and create a workflow that worked for both of us. At every turn, he asked great questions, adjusted as needed, and showed enthusiasm for the work. I also felt like he was able to read between the lines in working with me which helped to create a product that we are excited to start using. I recommend working with Shawn as a great partner in creative work."
+  name: "Rebekah Stendahl"
+  role: "Program Director"
+  organization: "Massachusetts Science & Engineering Fair"
+  project: "Science Fair Module Framework"
+  date: "November 2026"
+  services: ["Template design", "Canva", "Education"]

@@ -65,12 +65,8 @@ theme: label
     </section>
     {% endfor %}
 
-    {% if page.testimonial %}
-    <blockquote class="quote quote--big">
-      <p>{{ page.testimonial }}</p>
-      <footer>{{ page.testimonial_by }}</footer>
-    </blockquote>
-    {% endif %}
+    {%- assign page_quotes = site.data.testimonials | where: "client", page.slug -%}
+    {% for t in page_quotes %}{% include testimonial-full.html t=t %}{% endfor %}
 
     <aside class="fl-cta">
       <h2>Have a project in mind?</h2>

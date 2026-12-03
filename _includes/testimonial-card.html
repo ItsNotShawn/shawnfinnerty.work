@@ -1,0 +1,14 @@
+{%- comment -%}
+  Short quote card (freelance homepage). Usage: {% include testimonial-card.html t=testimonial %}
+  The "See the project" link only appears once the client's page in _clients/ is published.
+{%- endcomment -%}
+{%- assign t = include.t -%}
+{%- assign proj = site.clients | where_exp: "c", "c.slug == t.client" | first -%}
+<figure class="tcard">
+  <blockquote class="tcard__pull"><p>&ldquo;{{ t.pull }}&rdquo;</p></blockquote>
+  <figcaption class="tcard__by">
+    <strong>{{ t.name }}</strong>
+    <span>{{ t.role }}, {{ t.organization }}</span>
+  </figcaption>
+  {% if proj %}<a class="tcard__link" href="{{ proj.url | relative_url }}#testimonial">See the project &rarr;</a>{% endif %}
+</figure>

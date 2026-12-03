@@ -56,12 +56,12 @@ Year:
 What they needed:
 What you did:
 Results (a number or two if you have them):
-Testimonial (their exact words) and who said it (name, title, organization):
+Testimonial (their exact words), a short pull quote (one exact sentence from it), and who said it (name, title, organization):
 Link (optional):
 Files:
 ```
 
-Only send a testimonial the client actually wrote or approved, and check they're OK being named before it goes up.
+Only send a testimonial the client actually wrote or approved, and check they're OK being named before it goes up. Testimonials live in `_data/testimonials.yml`: the quote card on the freelance homepage and the full quote on the client's page both come from there.
 
 ## Other things you can send
 

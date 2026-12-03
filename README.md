@@ -11,7 +11,8 @@ Sending new content to Claude for the site? See [SEND-CONTENT.md](SEND-CONTENT.m
 | Homepage (channel select + Now Playing) | `index.html` | `/` |
 | Freelance hub | `freelance/index.html` | `/freelance/` |
 | Concept (example) projects | `_concepts/*.md` | `/freelance/examples/<file-name>/` |
-| Client work + testimonials | `_clients/*.md` | `/freelance/clients/<file-name>/` |
+| Client work | `_clients/*.md` | `/freelance/clients/<file-name>/` |
+| Testimonials | `_data/testimonials.yml` (cards: `_includes/testimonial-card.html`, full: `_includes/testimonial-full.html`) | quote card on `/freelance/`, full quote on the client's page |
 | Personal projects | `_projects/*.md` | `/portfolio/<file-name>/` |
 | Portfolio channels (names, numbers, colors) | `_data/channels.yml` | filter buttons + chips |
 | "AI, on my terms" page (draft copy) | `portfolio/ai/index.html` | `/portfolio/ai/` (linked from the AI channel via `intro_url`) |

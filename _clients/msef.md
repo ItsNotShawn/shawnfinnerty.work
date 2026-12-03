@@ -8,8 +8,6 @@ client_site: https://scifair.com
 summary: "A reusable template for MSEF's science fair modules, with a student deck and a teacher guide, then the Food and Motion modules rebuilt on it."
 client_about: "MSEF runs the statewide science and engineering fair for Massachusetts middle and high school students, and makes classroom materials that help students find a project."
 # image: /images/clients/msef/food-cover.jpg       # Food student deck, cover slide
-# testimonial: "..."                                # Rebekah's own words, once she sends them
-# testimonial_by: "Rebekah ..., Title, MSEF"
 works:
   - title: "Module framework"
     service: "Creative & Design"
