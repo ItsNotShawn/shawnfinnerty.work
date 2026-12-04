@@ -17,6 +17,14 @@ description: "Freelance creative and design, marketing and communications, and a
     </div>
   </section>
 
+  {%- assign featured_quotes = site.data.testimonials | where: "featured", true -%}
+  {% if featured_quotes.size > 0 %}
+  <section id="testimonials" class="fl-quotes wrap" aria-label="What clients say">
+    <h2 class="fl-quotes__label">What clients say</h2>
+    {% for t in featured_quotes %}{% include testimonial-feature.html t=t %}{% endfor %}
+  </section>
+  {% endif %}
+
   <section id="services" class="fl-section wrap">
     <h2>Services</h2>
     <div class="services">
@@ -73,12 +81,6 @@ description: "Freelance creative and design, marketing and communications, and a
       </a>
       {% endfor %}
     </div>
-    {%- assign featured_quotes = site.data.testimonials | where: "featured", true -%}
-    {% if featured_quotes.size > 0 %}
-    <div class="tcards">
-      {% for t in featured_quotes %}{% include testimonial-card.html t=t %}{% endfor %}
-    </div>
-    {% endif %}
   </section>
 
   <section id="process" class="fl-section wrap">

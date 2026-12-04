@@ -1,0 +1,14 @@
+{%- comment -%}
+  Big testimonial band (freelance homepage, right under the intro). Usage: {% include testimonial-feature.html t=testimonial %}
+  The "See the project" link only appears once the client's page in _clients/ is published.
+{%- endcomment -%}
+{%- assign t = include.t -%}
+{%- assign proj = site.clients | where_exp: "c", "c.slug == t.client" | first -%}
+<figure class="tfeature">
+  <span class="tfeature__mark" aria-hidden="true">&ldquo;</span>
+  <blockquote class="tfeature__pull"><p>{{ t.pull }}</p></blockquote>
+  <figcaption class="tfeature__foot">
+    <span class="tfeature__by"><strong>{{ t.name }}</strong><span>{{ t.role }}, {{ t.organization }}</span></span>
+    {% if proj %}<a class="btn tfeature__link" href="{{ proj.url | relative_url }}#testimonial">See the project &rarr;</a>{% endif %}
+  </figcaption>
+</figure>

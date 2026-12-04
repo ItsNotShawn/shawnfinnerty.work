@@ -17,6 +17,9 @@ theme: label
     </header>
     {% if page.image %}<div class="fl-detail__hero fl-detail__hero--natural">{% include media.html item=page %}</div>{% endif %}
 
+    {%- assign page_quotes = site.data.testimonials | where: "client", page.slug -%}
+    {% for t in page_quotes %}{% include testimonial-full.html t=t %}{% endfor %}
+
     <div class="fl-detail__layout">
       <dl class="fl-meta">
         {% if page.client_about %}<div><dt>About the client</dt><dd>{{ page.client_about }}</dd></div>{% endif %}
@@ -65,8 +68,6 @@ theme: label
     </section>
     {% endfor %}
 
-    {%- assign page_quotes = site.data.testimonials | where: "client", page.slug -%}
-    {% for t in page_quotes %}{% include testimonial-full.html t=t %}{% endfor %}
 
     <aside class="fl-cta">
       <h2>Have a project in mind?</h2>

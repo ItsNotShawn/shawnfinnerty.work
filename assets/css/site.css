@@ -783,3 +783,25 @@ html.no-motion .theme-screen::before, html.no-motion .theme-screen::after { anim
 .tfull__meta { margin-top: 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
 .tfull__meta .svc-tags { margin: 0; }
 .tfull__project { margin: 0; font-size: .92rem; color: #555; }
+
+/* Testimonials, featured: big yellow band on the freelance homepage, near the top */
+.fl-quotes { margin-top: 8px; margin-bottom: 8px; }
+.fl-quotes__label { font-size: 1rem; text-transform: uppercase; letter-spacing: .08em; margin: 0 0 12px; color: #555; font-family: inherit; font-weight: 700; }
+.tfeature {
+  position: relative; margin: 0 0 20px; padding: 40px 44px 34px; background: var(--yellow);
+  border: 3px solid #141414; border-radius: 8px; box-shadow: 8px 8px 0 #141414;
+}
+.tfeature__mark { position: absolute; top: -18px; left: 22px; font-family: var(--font-display); font-size: 7rem; line-height: 1; color: #141414; }
+.tfeature__pull { margin: 0; }
+.tfeature__pull p { margin: 0; font-family: var(--font-display); font-size: clamp(1.7rem, 3.8vw, 2.9rem); line-height: 1.18; color: #141414; max-width: 26ch; }
+.tfeature__foot { margin-top: 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; }
+.tfeature__by { display: flex; flex-direction: column; gap: 2px; font-size: 1.05rem; }
+.tfeature__by span { color: #333; }
+.tfeature__link { margin: 0; }
+@media (max-width: 600px) { .tfeature { padding: 34px 22px 26px; } .tfeature__mark { font-size: 5rem; top: -10px; left: 14px; } }
+
+/* Client page: full testimonial sits right under the header, in yellow */
+.fl-detail .tfull { margin: 32px 0 40px; background: var(--yellow); box-shadow: 8px 8px 0 #141414; }
+.fl-detail .tfull__pull { font-size: clamp(1.8rem, 4vw, 2.8rem); max-width: 28ch; }
+.fl-detail .tfull__by, .fl-detail .tfull__project { color: #333; }
+.fl-detail .tfull .svc-tags li { background: #fff; }
