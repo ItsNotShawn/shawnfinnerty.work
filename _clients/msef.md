@@ -56,7 +56,21 @@ works:
       - **Food Systems:** Production, Processing & Nutrition, Distribution, and Consumption & Waste.
       - **Motion:** Biomimicry, Migration, Water Flow, Driving, and Assisted Mobility.
       - Each area has starting questions, a Massachusetts "Did you know?" fact, testable "Try it" project ideas, and resource links I checked.
-    # gallery:
-    #   - { src: /images/clients/msef/food-area.jpg, alt: "Food module Production area page", caption: "Food: Production" }
-    #   - { src: /images/clients/msef/motion-area.jpg, alt: "Motion module area page", caption: "Motion: an area page" }
+    image: /images/clients/msef/food-area.jpg
+    image_alt: "Food module Production page: overview with a Massachusetts fact, starting questions, a photo and resource links"
+    gallery:
+      - { src: /images/clients/msef/food-map.jpg, alt: "Food module map with four areas: Production, Processing & Nutrition, Distribution, Consumption & Waste", caption: "Food: Choose Your Path" }
+      - { src: /images/clients/msef/motion-teacher-glance.jpg, alt: "Motion teacher guide page summarizing all five areas with Try project ideas", caption: "Motion teacher guide: areas at a glance" }
+  - title: "Before and after"
+    service: "Creative & Design"
+    year: 2026
+    summary: "The Motion module as I received it, and the same content rebuilt on the new template."
+    details: |
+      - **The map** became clickable cards, each with a one-line hook and an Explore button.
+      - **Each area page** now follows the same layout: an overview with a "Did you know?" fact, starting questions with a testable "Try it", a photo, and resources with clear link names.
+    gallery:
+      - { src: /images/clients/msef/before-motion-map.jpg, alt: "Original Motion draft: a wheel graphic with five topic names around it", caption: "Before: the original map" }
+      - { src: /images/clients/msef/motion-map.jpg, alt: "Rebuilt Motion map: five clickable area cards", caption: "After: Choose Your Path" }
+      - { src: /images/clients/msef/before-motion-area.jpg, alt: "Original Motion draft Biomimicry page with a short intro, one question and a list of raw links", caption: "Before: the Biomimicry page" }
+      - { src: /images/clients/msef/motion-area.jpg, alt: "Rebuilt Biomimicry page with overview, starting questions, kingfisher photo and named resources", caption: "After: the Biomimicry page" }
 ---
