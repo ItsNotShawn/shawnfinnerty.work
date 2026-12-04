@@ -1,13 +1,13 @@
 ---
 layout: client
-published: false        # DRAFT: switch to true once MSEF OKs being named and the real slide exports are in
 client: "Massachusetts Science & Engineering Fair (MSEF)"
 order: 2
 years: "2026"
 client_site: https://scifair.com
 summary: "A reusable template for MSEF's science fair modules, with a student deck and a teacher guide, then the Food and Motion modules rebuilt on it."
 client_about: "MSEF runs the statewide science and engineering fair for Massachusetts middle and high school students, and makes classroom materials that help students find a project."
-# image: /images/clients/msef/food-cover.jpg       # Food student deck, cover slide
+image: /images/clients/msef/map.jpg
+image_alt: "The student deck template's clickable map: four exploration area cards, each with an Explore button"
 works:
   - title: "Module framework"
     service: "Creative & Design"
@@ -22,29 +22,32 @@ works:
     service: "Creative & Design"
     year: 2026
     summary: "A clickable Canva deck in MSEF's brand that takes a student from a big idea to a project they can actually do, on any topic."
-    # image: /images/clients/msef/food-map.jpg
+    image: /images/clients/msef/area.jpg
+    image_alt: "Exploration area page from the student template: overview, starting questions and resources"
     details: |
       - **One clear path.** A clickable map of topic areas, a page per area, then idea building, narrowing down and planning, with Back, Map and Next buttons throughout.
       - **Built to reuse.** Map layouts for four or five areas, and notes on every page telling the next author what to write.
       - **Printable worksheets.** New "My Ideas" and "My Project Idea" sheets that go straight into a student's project notebook.
       - **A "Check Your Idea" checklist** (time, materials, safety, data) in place of a yes/no flowchart that was hard to follow.
-    # gallery:
-    #   - { src: /images/clients/msef/my-ideas.jpg, alt: "My Ideas printable worksheet", caption: "My Ideas worksheet" }
-    #   - { src: /images/clients/msef/check-idea.jpg, alt: "Check Your Idea checklist", caption: "Check Your Idea" }
+    gallery:
+      - { src: /images/clients/msef/my-ideas.jpg, alt: "My Ideas worksheet with three idea boxes and matching question boxes", caption: "My Ideas worksheet" }
+      - { src: /images/clients/msef/check-idea.jpg, alt: "Check Your Idea page: time, materials, safety and data checks", caption: "Check Your Idea" }
+      - { src: /images/clients/msef/builder-guide.jpg, alt: "Builder Guide slide telling the next module author how to set up the template", caption: "Builder guide for future authors" }
   - title: "Teacher guide"
     service: "Creative & Design"
     year: 2026
     summary: "A separate guide for each module so a teacher can run it without being a subject expert. It follows the teacher's side of the framework: prepare, launch, explore, develop ideas, plan projects."
-    # image: /images/clients/msef/teacher-stages.jpg
+    image: /images/clients/msef/teacher-stages.jpg
+    image_alt: "Teacher guide overview with five stages: prepare, launch, explore, develop ideas, plan projects"
     details: |
       - **Prep in one place.** What you'll need, a prep checklist, the launch video, the printable sheets, and the research plans students move on to.
       - **Areas at a glance.** A one-line summary of each topic area with "Try:" project ideas, so teachers can pick the areas that fit their class.
       - **Guiding students.** Questions to ask in one-on-one conferences, and what to watch for: ideas that are too broad, kit projects with nothing to test, and projects that need safety approval.
       - **Project planning.** A science-or-engineering check, a feasibility check, and a reminder to help students shrink an idea rather than scrap it.
       - **Notes on every page,** in MSEF orange to set it apart from the blue student deck.
-    # gallery:
-    #   - { src: /images/clients/msef/teacher-guiding.jpg, alt: "Guiding Students page with conference questions", caption: "Guiding students" }
-    #   - { src: /images/clients/msef/teacher-planning.jpg, alt: "Guide Project Planning page with a feasibility check", caption: "Project planning" }
+    gallery:
+      - { src: /images/clients/msef/teacher-guiding.jpg, alt: "Guiding Students page with conference questions and what to watch for", caption: "Guiding students" }
+      - { src: /images/clients/msef/teacher-planning.jpg, alt: "Guide Project Planning page with a feasibility check", caption: "Project planning" }
   - title: "Food and Motion modules"
     service: "Creative & Design"
     year: 2026
