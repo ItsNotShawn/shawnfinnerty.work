@@ -22,11 +22,16 @@ linkedin:
 # Results to show next to each platform's posts (leave a platform out until you have numbers).
 # Source: Meta Business Suite exports, Sep 6 to Dec 5, 2026. Compared with BionicSkins' own posts from September.
 results:
+  # Only numbers anyone can see on the posts themselves (likes, reactions, comments, shares, post dates).
+  # Private insights (views, reach, saves, follows) wait until Bri OKs sharing them:
+  #   instagram: { value: "8", label: "saves on my posts, after 0 on their five September posts" }
+  #   instagram: { value: "2", label: "new follows from my first post, the only follows any of their posts brought in from September to December" }
+  #   instagram: { value: "214", label: "people reached by my Oct 29 reel, second only to their team intro for Bri" }
+  #   facebook:  { value: "690", label: "views on my Oct 20 post" }
   instagram:
-    - { value: "8", label: "saves on my posts, after 0 on their five September posts" }
-    - { value: "2", label: "new follows from my first post, the only follows any of their posts brought in from September to December" }
-    - { value: "214", label: "people reached by my Oct 29 reel, second only to their team intro for Bri" }
+    - { value: "13", label: "likes on my Oct 20 post, the most since their team intro for Bri in September" }
+    - { value: "5", label: "posts from Oct 20 to Nov 25, after a 25-day gap with nothing posted" }
   facebook:
-    - { value: "690", label: "views on my Oct 20 post, with 52 reactions, comments and shares" }
-    - { value: "7", label: "comments on that post, the only comments outside their two biggest team intros" }
+    - { value: "52", label: "reactions, comments and shares on my Oct 20 post, the most of any post outside their two biggest team intros" }
+    - { value: "7", label: "comments on that post, the only comments outside those two intros" }
     - { value: "6", label: "posts from Oct 20 to Nov 25, about one a week, after a 25-day gap with nothing posted" }
