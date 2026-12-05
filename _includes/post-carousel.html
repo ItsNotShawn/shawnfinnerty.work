@@ -24,6 +24,7 @@
       {% for r in include.results %}<div><dt>{{ r.value }}</dt><dd>{{ r.label }}</dd></div>{% endfor %}
     </dl>
     {% endif %}
-    <p class="pc__meta">{{ include.posts.size }} posts</p>
+    {%- assign pdates = include.posts | map: "date" | compact | sort -%}
+    <p class="pc__meta">{{ include.posts.size }} posts{% if pdates.size > 0 %}{% assign d0 = pdates | first %}{% assign d1 = pdates | last %}{% assign y0 = d0 | date: "%Y" %}{% assign y1 = d1 | date: "%Y" %} &middot; {% if y0 == y1 %}{{ d0 | date: "%b %-d" }} to {{ d1 | date: "%b %-d, %Y" }}{% else %}{{ d0 | date: "%b %-d, %Y" }} to {{ d1 | date: "%b %-d, %Y" }}{% endif %}{% endif %}</p>
   </aside>
 </div>
