@@ -25,7 +25,13 @@ Placeholder: photos.
 
 ## Engagement photography, 2024
 
-Placeholder: photos.
+<div class="photo-set">
+  <img src="/images/photography/engagement-01.jpg" alt="A man on one knee proposing to a laughing woman in front of a plant-covered holiday tree in a greenhouse, framed by leaves" loading="lazy">
+  <div class="photo-row">
+    <img src="/images/photography/engagement-02.jpg" alt="Close-up of the couple's hands, her engagement ring resting on his hand" style="--ar:1.5" loading="lazy">
+    <img src="/images/photography/engagement-03.jpg" alt="The woman laughing behind palm fronds, her ring hand in front of her face" style="--ar:0.667" loading="lazy">
+  </div>
+</div>
 
 ## Various film photography
 
