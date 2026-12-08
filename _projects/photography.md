@@ -107,7 +107,45 @@ Placeholder: a line about why you shoot film.
 
 ## Various film photography
 
-Placeholder: photos.
+<div class="photo-set">
+  <div class="photo-row">
+    <img src="/images/photography/film-01.jpg" alt="Black-and-white tire shop signs under a white church steeple" style="--ar:0.663" loading="lazy">
+  </div>
+  <div class="photo-row">
+    <img src="/images/photography/film-02.jpg" alt="Black-and-white panorama of a crowd lining a parade route" style="--ar:2.439" loading="lazy">
+  </div>
+  <div class="photo-row">
+    <img src="/images/photography/film-03.jpg" alt="Polaroid of friends at Fenway Park, one in a Devers jersey" style="--ar:0.807" loading="lazy">
+    <img src="/images/photography/film-04.jpg" alt="Polaroid of Fenway Park's field from the bleachers" style="--ar:0.807" loading="lazy">
+    <img src="/images/photography/film-05.jpg" alt="Backlit cobblestone street between fire escapes in New York" style="--ar:0.663" loading="lazy">
+    <img src="/images/photography/film-06.jpg" alt="Busy fish market counter with hanging scales and red bags" style="--ar:1.509" loading="lazy">
+  </div>
+  <div class="photo-row">
+    <img src="/images/photography/film-07.jpg" alt="TWA Hotel's red sunken lounge in front of a vintage plane" style="--ar:1.361" loading="lazy">
+    <img src="/images/photography/film-08.jpg" alt="Curved lounge with striped walls and pastel velvet seats" style="--ar:1.469" loading="lazy">
+  </div>
+  <div class="photo-row">
+    <img src="/images/photography/film-09.jpg" alt="Black-and-white Polaroid of friends at a cafe table" style="--ar:0.806" loading="lazy">
+    <img src="/images/photography/film-10.jpg" alt="A friend fishing at the edge of a green forest pond" style="--ar:1.509" loading="lazy">
+    <img src="/images/photography/film-11.jpg" alt="Fisheye shot of two friends standing in a pine tree" style="--ar:1.509" loading="lazy">
+  </div>
+  <div class="photo-row">
+    <img src="/images/photography/film-12.jpg" alt="Prism-lens portrait repeating a smiling friend by the water" style="--ar:1.509" loading="lazy">
+  </div>
+  <div class="photo-row">
+    <img src="/images/photography/film-13.jpg" alt="Black-and-white panorama of a dog running across a backyard" style="--ar:2.504" loading="lazy">
+  </div>
+  <div class="photo-row">
+    <img src="/images/photography/film-14.jpg" alt="Polaroid of a hazy sunset over a lake through leaves" style="--ar:0.813" loading="lazy">
+    <img src="/images/photography/film-15.jpg" alt="Polaroid of autumn trees below hazy mountains" style="--ar:0.814" loading="lazy">
+    <img src="/images/photography/film-16.jpg" alt="Polaroid from above of guests circling a couple on a dance floor" style="--ar:0.804" loading="lazy">
+  </div>
+  <div class="photo-row">
+    <img src="/images/photography/film-17.jpg" alt="Polaroid of a little girl lifted up on a wedding dance floor" style="--ar:0.809" loading="lazy">
+    <img src="/images/photography/film-18.jpg" alt="Polaroid of a bride and friends singing on the dance floor" style="--ar:0.81" loading="lazy">
+    <img src="/images/photography/film-19.jpg" alt="Polaroid of a man holding a smiling little girl at a wedding" style="--ar:0.817" loading="lazy">
+  </div>
+</div>
 
 ## Various digital photography
 
