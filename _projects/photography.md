@@ -110,26 +110,24 @@ Placeholder: a line about why you shoot film.
 <div class="photo-set">
   <div class="photo-row">
     <img src="/images/photography/film-01.jpg" alt="Black-and-white tire shop signs under a white church steeple" style="--ar:0.663" loading="lazy">
+    <img src="/images/photography/film-03.jpg" alt="Polaroid of friends at Fenway Park, one in a Devers jersey" style="--ar:0.807" loading="lazy">
+    <img src="/images/photography/film-04.jpg" alt="Polaroid of Fenway Park's field from the bleachers" style="--ar:0.807" loading="lazy">
   </div>
   <div class="photo-row">
     <img src="/images/photography/film-02.jpg" alt="Black-and-white panorama of a crowd lining a parade route" style="--ar:2.439" loading="lazy">
   </div>
   <div class="photo-row">
-    <img src="/images/photography/film-03.jpg" alt="Polaroid of friends at Fenway Park, one in a Devers jersey" style="--ar:0.807" loading="lazy">
-    <img src="/images/photography/film-04.jpg" alt="Polaroid of Fenway Park's field from the bleachers" style="--ar:0.807" loading="lazy">
     <img src="/images/photography/film-05.jpg" alt="Backlit cobblestone street between fire escapes in New York" style="--ar:0.663" loading="lazy">
     <img src="/images/photography/film-06.jpg" alt="Busy fish market counter with hanging scales and red bags" style="--ar:1.509" loading="lazy">
-  </div>
-  <div class="photo-row">
     <img src="/images/photography/film-07.jpg" alt="TWA Hotel's red sunken lounge in front of a vintage plane" style="--ar:1.361" loading="lazy">
-    <img src="/images/photography/film-08.jpg" alt="Curved lounge with striped walls and pastel velvet seats" style="--ar:1.469" loading="lazy">
   </div>
   <div class="photo-row">
+    <img src="/images/photography/film-08.jpg" alt="Curved lounge with striped walls and pastel velvet seats" style="--ar:1.469" loading="lazy">
     <img src="/images/photography/film-09.jpg" alt="Black-and-white Polaroid of friends at a cafe table" style="--ar:0.806" loading="lazy">
     <img src="/images/photography/film-10.jpg" alt="A friend fishing at the edge of a green forest pond" style="--ar:1.509" loading="lazy">
-    <img src="/images/photography/film-11.jpg" alt="Fisheye shot of two friends standing in a pine tree" style="--ar:1.509" loading="lazy">
   </div>
   <div class="photo-row">
+    <img src="/images/photography/film-11.jpg" alt="Fisheye shot of two friends standing in a pine tree" style="--ar:1.509" loading="lazy">
     <img src="/images/photography/film-12.jpg" alt="Prism-lens portrait repeating a smiling friend by the water" style="--ar:1.509" loading="lazy">
   </div>
   <div class="photo-row">
