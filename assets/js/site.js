@@ -239,3 +239,25 @@
     update();
   });
 })();
+
+/* Rotating covers: <img data-rotate="a.jpg|b.jpg|..."> starts on a random photo and changes every 10 seconds */
+(function () {
+  var imgs = Array.prototype.slice.call(document.querySelectorAll("img[data-rotate]"));
+  imgs.forEach(function (img) {
+    var list = img.getAttribute("data-rotate").split("|").filter(Boolean);
+    if (list.length < 2) return;
+    var cur = -1;
+    var pick = function () { var n; do { n = Math.floor(Math.random() * list.length); } while (n === cur); return n; };
+    var show = function (n, fade) {
+      var pre = new Image();
+      pre.onload = function () {
+        if (!fade) { img.src = list[n]; cur = n; return; }
+        img.classList.add("is-fading");
+        setTimeout(function () { img.src = list[n]; cur = n; img.classList.remove("is-fading"); }, 600);
+      };
+      pre.src = list[n];
+    };
+    show(pick(), false);
+    setInterval(function () { if (!document.hidden) show(pick(), true); }, 10000);
+  });
+})();

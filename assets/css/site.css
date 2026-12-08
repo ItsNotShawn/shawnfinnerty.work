@@ -606,7 +606,11 @@ html.no-tracking .vhs__track { display: none; }
 .prose h2, .portfolio__about h2 { font-size: 2.1rem; }
 
 /* content sits above the page background but under the VHS overlay layers */
-.theme-screen > header, .theme-screen > main, .theme-screen > footer, .theme-screen > .osd-bar { position: relative; z-index: 1; }
+.theme-screen > header, .theme-screen > main, .theme-screen > footer, .theme-screen > .osd-bar { position: relative; }
+/* photos sit above the scanline/grain/tracking layers (49-53) but under the picture-settings menu (60) */
+.theme-screen .photo, .theme-screen .photo-set img { position: relative; z-index: 54; }
+img[data-rotate] { transition: opacity .6s ease; }
+img[data-rotate].is-fading { opacity: 0; }
 
 /* intensity row in the menu */
 .fx__level::before { content: "High"; }

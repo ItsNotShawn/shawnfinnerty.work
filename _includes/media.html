@@ -1,9 +1,18 @@
 {%- comment -%}
   Shows an item's image if its front matter has `image:`, otherwise the no-signal placeholder.
   Usage: {% include media.html item=project %}
+  Optional front matter:
+    image_rotate: /images/photography/   -> cycles through every photo in that folder (random order, every 10 s)
+    image_is_photo: true                 -> keeps the VHS scanlines/grain off this image
 {%- endcomment -%}
 {%- if include.item.image -%}
-<img class="media" src="{{ include.item.image | relative_url }}" alt="{{ include.item.image_alt | default: include.item.title | escape }}" loading="lazy">
+{%- assign rot = "" -%}
+{%- if include.item.image_rotate -%}
+  {%- assign rotdir = include.item.image_rotate | remove_first: "/" -%}
+  {%- assign rotfiles = site.static_files | where_exp: "f", "f.path contains rotdir" -%}
+  {%- for f in rotfiles -%}{%- assign ext = f.extname | downcase -%}{%- if ext == ".jpg" or ext == ".jpeg" or ext == ".png" or ext == ".webp" -%}{%- assign rot = rot | append: "|" | append: f.path -%}{%- endif -%}{%- endfor -%}
+{%- endif -%}
+<img class="media{% if include.item.image_is_photo or include.item.image_rotate %} photo{% endif %}" src="{{ include.item.image | relative_url }}" alt="{{ include.item.image_alt | default: include.item.title | escape }}" loading="lazy"{% if rot != "" %} data-rotate="{{ rot | remove_first: '|' }}"{% endif %}>
 {%- else -%}
 {% include nosignal.html label=include.item.title %}
 {%- endif -%}

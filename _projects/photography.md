@@ -7,7 +7,9 @@ featured: false   # true = shows in Now Playing on the homepage
 summary: "Film and digital photography: Europe, Arizona, an engagement shoot, and more."
 role: "Photography"
 tools: "Placeholder: your cameras and film stocks"
-# image: /images/photography/cover.jpg   # uncomment once you add a cover image
+image: /images/photography/engagement-01.jpg
+image_alt: "A photo from my photography sets"
+image_rotate: /images/photography/   # the cover cycles through every photo in this folder
 ---
 
 Placeholder: a line about why you shoot film.
