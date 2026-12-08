@@ -19,7 +19,29 @@ Placeholder: a line about why you shoot film.
 
 ## Europe, film, 2024
 
-Placeholder: photos.
+<div class="photo-set">
+  <div class="photo-row">
+    <img src="/images/photography/europe-01.jpg" alt="Moss-covered boulders and tall thin trees below a rock ledge" style="--ar:1.524" loading="lazy">
+    <img src="/images/photography/europe-02.jpg" alt="Forest floor covered in orange leaves and mossy rocks under tall pale trees" style="--ar:0.666" loading="lazy">
+    <img src="/images/photography/europe-03.jpg" alt="Gothic brick church tower rising behind an arcaded balcony" style="--ar:0.662" loading="lazy">
+  </div>
+  <div class="photo-row">
+    <img src="/images/photography/europe-04.jpg" alt="Stone doorway in a brick wall opening onto a hedged garden" style="--ar:0.662" loading="lazy">
+    <img src="/images/photography/europe-05.jpg" alt="Dark archway framing a cobblestone lane and people walking toward the light" style="--ar:0.657" loading="lazy">
+    <img src="/images/photography/europe-06.jpg" alt="Sunlight through stained glass windows with coats of arms, patterns cast on the wall" style="--ar:0.659" loading="lazy">
+    <img src="/images/photography/europe-07.jpg" alt="Three friends looking down over a carved stone staircase beside a lit chandelier" style="--ar:0.657" loading="lazy">
+  </div>
+  <div class="photo-row">
+    <img src="/images/photography/europe-08.jpg" alt="A friend smiling in an ornate mirror at a holiday market" style="--ar:0.656" loading="lazy">
+    <img src="/images/photography/europe-09.jpg" alt="Crowds outside Hotel Victoria in Amsterdam on a bright, wet afternoon" style="--ar:1.512" loading="lazy">
+    <img src="/images/photography/europe-10.jpg" alt="Narrow Amsterdam street with a man glancing back at the camera" style="--ar:0.661" loading="lazy">
+  </div>
+  <div class="photo-row">
+    <img src="/images/photography/europe-11.jpg" alt="Low sun and long shadows on a canal street with a one-way sign" style="--ar:0.661" loading="lazy">
+    <img src="/images/photography/europe-12.jpg" alt="Ornate corner building with striped orange awnings beside a red-brick museum" style="--ar:0.661" loading="lazy">
+    <img src="/images/photography/europe-13.jpg" alt="Tram tracks crossing a tree-lined street at golden hour" style="--ar:1.524" loading="lazy">
+  </div>
+</div>
 
 ## Arizona, film, 2023
 
