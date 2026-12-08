@@ -147,4 +147,14 @@ Placeholder: a line about why you shoot film.
 
 ## Various digital photography
 
-Placeholder: photos.
+<div class="photo-set">
+  <div class="photo-row">
+    <img src="/images/photography/digital-01.jpg" alt="Black-and-white cat in a sunny window, whiskers lit up" style="--ar:0.666" loading="lazy">
+    <img src="/images/photography/digital-02.jpg" alt="The same cat looking up into the window light" style="--ar:0.666" loading="lazy">
+    <img src="/images/photography/digital-05.jpg" alt="Black-and-white view up a tower on Boylston Street, Boston" style="--ar:0.667" loading="lazy">
+  </div>
+  <div class="photo-row">
+    <img src="/images/photography/digital-03.jpg" alt="Yellow lab with eyes closed in the grass, prism reflections around it" style="--ar:0.666" loading="lazy">
+    <img src="/images/photography/digital-04.jpg" alt="Yellow lab running toward the camera across a shady lawn" style="--ar:0.666" loading="lazy">
+  </div>
+</div>
