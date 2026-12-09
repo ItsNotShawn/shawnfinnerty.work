@@ -6,7 +6,7 @@ client: "BionicSkins"
 order: 1
 years: "April 2025 to now"
 client_site: https://bionicskins.com
-summary: "Ongoing social media, a patient testimonial video, a search and social audit, and a 3D process animation for a Boston prosthetics startup."
+summary: "Ongoing social media, a patient testimonial video, a web portal training video, a search and social audit, and a 3D process animation for a Boston prosthetics startup."
 client_about: "A Boston-area startup making a custom prosthetic socket-and-liner system for people with below-knee amputations."
 # image: /images/clients/bionicskins/cover.jpg
 works:
