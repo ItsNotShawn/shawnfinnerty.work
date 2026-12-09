@@ -820,3 +820,13 @@ html.no-motion .theme-screen::before, html.no-motion .theme-screen::after { anim
 .photo-row { display: flex; gap: 12px; align-items: flex-start; }
 .photo-row img { flex: var(--ar, 1) 1 0; min-width: 0; aspect-ratio: var(--ar, auto); object-fit: cover; }
 @media (max-width: 560px) { .photo-row { flex-direction: column; } .photo-row img { flex: none; } }
+
+/* Number tiles on project pages (_includes/stat-tiles.html) */
+.stat-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; margin: 12px 0 28px; }
+.stat-tile { border: 2px solid var(--ch, #fff); border-radius: 10px; padding: 14px; display: grid; gap: 4px; }
+.stat-tile__value { font-size: 2.4rem; line-height: 1; color: var(--ch, #fff); }
+.stat-tile__label { font-size: .9rem; color: #ccc; line-height: 1.35; }
+.thumb-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 12px 0 28px; }
+.thumb-row figure { margin: 0; }
+.thumb-row img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; border-radius: 8px; }
+.thumb-row figcaption { font-size: .85rem; margin-top: 6px; color: #bbb; }

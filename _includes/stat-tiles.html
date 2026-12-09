@@ -1,0 +1,10 @@
+{%- comment -%}
+  Row of number tiles in the channel color. Usage:
+    {% include stat-tiles.html stats=page.stats %}
+  where front matter has  stats: [ { value: "15", label: "videos" }, ... ]
+{%- endcomment -%}
+<div class="stat-tiles">
+  {%- for s in include.stats %}
+  <div class="stat-tile"><span class="stat-tile__value osd">{{ s.value }}</span><span class="stat-tile__label">{{ s.label }}</span></div>
+  {%- endfor %}
+</div>

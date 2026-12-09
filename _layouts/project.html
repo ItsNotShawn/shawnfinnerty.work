@@ -17,7 +17,7 @@ theme: screen
       <h1 class="project__title">{{ page.title }}</h1>
       <p class="project__summary">{{ page.summary }}</p>
     </header>
-    <div class="project__hero screen-frame">{% include media.html item=page %}</div>
+    <div class="project__hero screen-frame">{% if page.hero_youtube %}{% include embed.html youtube=page.hero_youtube title=page.hero_title %}{% else %}{% include media.html item=page %}{% endif %}</div>
     <div class="project__layout">
       <dl class="project__meta">
         {% if page.year %}<div><dt>Year</dt><dd>{{ page.year }}</dd></div>{% endif %}
