@@ -40,6 +40,14 @@ works:
       - Laid clips of the patient over the interview, so you see what the family is describing
       - Added captions throughout
       - The 47-second version above is the one made for AOPA's event in Las Vegas, where it was shown during a keynote
+  - title: "Web portal training video"
+    service: "Creative & Design"
+    year: 2025
+    summary: "Shot and edited a 6-minute training video that walks one of BionicSkins' clients through using their web portal."
+    youtube: xjdu1xNAH9c
+    details: |
+      - Filmed all of the on-camera explanations of how the portal works
+      - Edited the whole video, cutting in BionicSkins' own B-roll footage where it helped show what was being explained
   - title: "Search and social audit"
     service: "Analytics & Business"
     year: 2026
