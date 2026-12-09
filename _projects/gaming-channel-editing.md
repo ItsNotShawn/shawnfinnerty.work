@@ -16,7 +16,6 @@ stats:
   - { value: "42K", label: "total views, about" }
   - { value: "30K", label: "views on our best Short" }
   - { value: "1K", label: "views on a typical Short (median)" }
-  - { value: "32", label: "subscribers" }
 balatro_stats:
   - { value: "2 hrs", label: "of recording, from both of our perspectives" }
   - { value: "16 min", label: "final video" }
