@@ -6,7 +6,7 @@ client: "BionicSkins"
 order: 1
 years: "April 2025 to now"
 client_site: https://bionicskins.com
-summary: "Ongoing social media, a search and social audit, and a 3D process animation for a Boston prosthetics startup."
+summary: "Ongoing social media, a patient testimonial video, a search and social audit, and a 3D process animation for a Boston prosthetics startup."
 client_about: "A Boston-area startup making a custom prosthetic socket-and-liner system for people with below-knee amputations."
 # image: /images/clients/bionicskins/cover.jpg
 works:
@@ -29,6 +29,17 @@ works:
         angle: "More technical framing for prosthetists and the industry: a tool that supports their work, not one that replaces it."
         data_file: bionicskins_posts
         data_key: linkedin
+  - title: "Patient testimonial video"
+    service: "Creative & Design"
+    summary: "Edited a 17-minute Zoom interview with a patient's family into a 3-minute video and a 47-second cut for AOPA (the American Orthotic & Prosthetic Association), which was shown during a keynote presentation."
+    video: /images/clients/bionicskins/patient-testimonial.mp4
+    image: /images/clients/bionicskins/patient-testimonial.jpg   # poster frame
+    play_with_sound: true
+    details: |
+      - Cut a 17-minute call down to the moments that tell the story, in two lengths: 3 minutes and 47 seconds
+      - Laid clips of the patient over the interview, so you see what the family is describing
+      - Added captions throughout
+      - The 47-second version above is the one made for AOPA
   - title: "Search and social audit"
     service: "Analytics & Business"
     year: 2026
