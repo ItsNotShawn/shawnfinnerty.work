@@ -4,7 +4,7 @@ title: "Block In: Plan Your Painting in Layers"
 channel: ai
 also: [design]   # extra channels this project also shows up under
 year: 2026
-featured: false   # true = shows in Now Playing on the homepage
+featured: false   # true = big double-width card on My Work
 summary: "A free tool that turns a painting reference into simple shapes, paint mixes and a back-to-front painting order, with a grid that matches your canvas."
 role: "Idea, design, testing"
 tools: "Claude"

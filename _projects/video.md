@@ -3,7 +3,7 @@ layout: project
 title: "Video Work"
 channel: motion
 year: 2025
-featured: false   # true = shows in Now Playing on the homepage
+featured: false   # true = big double-width card on My Work
 summary: "Music video and camera work, including a cover of \"The Weight\" made as a Christmas present for my mom."
 role: "Filming, editing"
 tools: "Placeholder: e.g. Premiere Pro, your camera"

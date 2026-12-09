@@ -5,7 +5,6 @@ body_class: home
 seo_title: "Shawn Finnerty | Designer for Video, Branding, Marketing & Data in Medford/Boston"
 description: "Shawn Finnerty is a Medford/Boston designer working across video, branding, marketing, and data. Freelance creative, marketing, and analytics services, plus personal work in games, hardware, and 3D."
 ---
-{%- assign featured = site.projects | where: "featured", true | sort: "year" | reverse -%}
 <div class="osd-bar osd" aria-hidden="true">
   <span>Play &#9654;</span>
   <span>SP <span data-osd-clock>0:00:00</span></span>
@@ -52,35 +51,6 @@ description: "Shawn Finnerty is a Medford/Boston designer working across video, 
         <span class="channel__go osd">Tune in &#9654;</span>
       </a>
   </nav>
-
-  {% if featured.size > 0 %}
-  <section class="nowplaying wrap" aria-roledescription="carousel" aria-label="Now playing: featured projects" data-nowplaying>
-    <div class="nowplaying__head">
-      <h2 class="osd nowplaying__label"><span class="rec" aria-hidden="true"></span>Now playing</h2>
-      <div class="nowplaying__controls">
-        <button type="button" class="np-btn osd" data-np-prev aria-label="Previous project">&#9664;&#9664;</button>
-        <button type="button" class="np-btn osd" data-np-toggle aria-label="Pause rotation">&#10074;&#10074;</button>
-        <button type="button" class="np-btn osd" data-np-next aria-label="Next project">&#9654;&#9654;</button>
-      </div>
-    </div>
-    <div class="nowplaying__deck" aria-live="polite">
-      {% for p in featured %}
-      {%- assign ch = site.data.channels | where: "id", p.channel | first -%}
-      <article class="np-slide" style="--ch: {{ ch.color }}" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ featured.size }}"{% unless forloop.first %} hidden{% endunless %}>
-        <a href="{{ p.url | relative_url }}" class="np-slide__link">
-          <div class="np-slide__media screen-frame">{% include media.html item=p %}</div>
-          <div class="np-slide__body">
-            <span class="chip osd">CH {{ ch.number }} {{ ch.name }}</span>
-            <h3>{{ p.title }}</h3>
-            <p>{{ p.summary }}</p>
-            <span class="np-slide__more">Watch the project</span>
-          </div>
-        </a>
-      </article>
-      {% endfor %}
-    </div>
-  </section>
-  {% endif %}
 
   <section class="home__about wrap">
     <h2 class="visually-hidden">About</h2>

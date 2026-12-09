@@ -4,7 +4,7 @@ title: "Match Breakers"
 channel: games
 also: [photo-sound, motion]   # extra channels this project also shows up under
 year: 2023
-featured: false   # true = shows in Now Playing on the homepage
+featured: false   # true = big double-width card on My Work
 summary: "A rhythm game made for the GMTK Game Jam 2023. I made the music, sound, title screen animations and itch.io art."
 role: "Composer, sound design, motion graphics, art"
 tools: "After Effects, Placeholder: your DAW"

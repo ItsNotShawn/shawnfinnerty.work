@@ -3,7 +3,7 @@ layout: project
 title: "BionicSkins Social Media"
 channel: design
 year: 2026
-featured: false   # true = shows in Now Playing on the homepage
+featured: false   # true = big double-width card on My Work
 summary: "Weekly social posts for a Boston prosthetics startup: plain-language explainers on how their custom liners and sockets work, made for patients, families and clinicians."
 role: "Content strategy, design, writing"
 tools: "Canva"

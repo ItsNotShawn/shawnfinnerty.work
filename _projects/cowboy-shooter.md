@@ -4,7 +4,7 @@ title: "Unreal Engine Cowboy Shooter Test"
 channel: games
 also: [motion]   # extra channels this project also shows up under
 year: 2024   # check: the old page didn't list a year
-featured: false   # true = shows in Now Playing on the homepage
+featured: false   # true = big double-width card on My Work
 summary: "Placeholder: one line on this Unreal Engine cowboy shooter test."
 role: "Placeholder"
 tools: "Unreal Engine"

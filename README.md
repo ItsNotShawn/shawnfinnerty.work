@@ -8,7 +8,7 @@ Sending new content to Claude for the site? See [SEND-CONTENT.md](SEND-CONTENT.m
 
 | What | Where | Shows up at |
 |---|---|---|
-| Homepage (channel select + Now Playing) | `index.html` | `/` |
+| Homepage (channel select) | `index.html` | `/` |
 | Freelance hub | `freelance/index.html` | `/freelance/` |
 | Concept (example) projects | `_concepts/*.md` | `/freelance/examples/<file-name>/` |
 | Client work | `_clients/*.md` | `/freelance/clients/<file-name>/` |
@@ -27,7 +27,7 @@ title: "Project name"
 channel: games          # games, hardware, motion, design, or photo-sound
 also: [design]          # optional: extra channels it should also appear under
 year: 2026              # newest first on the portfolio page
-featured: true          # true = appears in Now Playing on the homepage
+featured: true          # true = shows as a big double-width card on My Work
 summary: "One line about it."
 image: /images/my-project/cover.jpg   # leave out to show the "no signal" placeholder
 ```

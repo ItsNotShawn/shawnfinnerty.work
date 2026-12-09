@@ -24,3 +24,4 @@ Made for [BionicSkins](/freelance/clients/bionicskins/#patient-testimonial-video
 - Cut a 17-minute call down to the moments that tell the story, in two lengths
 - Laid clips of the patient over the interview, so you see what the family is describing
 - Added captions throughout
+- Made the 47-second cut for AOPA's event in Las Vegas, where it was shown during a keynote presentation

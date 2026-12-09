@@ -3,7 +3,7 @@ layout: project
 title: "Electrical Wiring"
 channel: hardware
 year: 2025
-featured: false   # true = shows in Now Playing on the homepage
+featured: false   # true = big double-width card on My Work
 summary: "Placeholder: wiring projects, what was built and why."
 role: "Electrical work"
 tools: "Placeholder"

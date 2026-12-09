@@ -4,7 +4,7 @@ title: "PS1-Style Game Starter Asset"
 channel: games
 also: [motion]   # extra channels this project also shows up under
 year: 2026
-featured: true   # true = shows in Now Playing on the homepage
+featured: true   # true = big double-width card on My Work
 summary: "A ready-to-build PS1-style game template, so new ideas get to playable fast."
 role: "Game development, technical art"
 tools: "Placeholder: e.g. Unity, Blender"

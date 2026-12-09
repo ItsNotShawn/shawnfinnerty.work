@@ -4,7 +4,7 @@ title: "Writer Deck"
 channel: hardware
 also: [design]   # extra channels this project also shows up under
 year: 2026
-featured: true   # true = shows in Now Playing on the homepage
+featured: true   # true = big double-width card on My Work
 summary: "A distraction-free writing device designed and built from scratch."
 role: "Industrial design, hardware, software"
 tools: "Placeholder: e.g. Raspberry Pi, e-ink display, 3D printing"

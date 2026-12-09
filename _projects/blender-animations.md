@@ -3,7 +3,7 @@ layout: project
 title: "Blender Animations"
 channel: motion
 year: 2025
-featured: false   # true = shows in Now Playing on the homepage
+featured: false   # true = big double-width card on My Work
 summary: "Placeholder: a reel of 3D animation work made in Blender."
 role: "3D animation"
 tools: "Blender"

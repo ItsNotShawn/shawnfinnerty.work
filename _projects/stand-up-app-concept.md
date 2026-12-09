@@ -3,7 +3,7 @@ layout: project
 title: "Stand Up App Concept"
 channel: design
 year: 2026
-featured: false   # true = shows in Now Playing on the homepage
+featured: false   # true = big double-width card on My Work
 summary: "A calmer civic app: one structured question a day, collective trends instead of comment sections, and plain-language explainers."
 role: "Product concept, UX/UI design"
 tools: "Placeholder: e.g. Figma"

@@ -3,7 +3,7 @@ layout: project
 title: "Music"
 channel: photo-sound
 year: 2025
-featured: false   # true = shows in Now Playing on the homepage
+featured: false   # true = big double-width card on My Work
 summary: "Original songs across rock and indie, electronic, and hip-hop, plus a few remakes."
 role: "Writing, production, mixing"
 tools: "Placeholder: your DAW and instruments"

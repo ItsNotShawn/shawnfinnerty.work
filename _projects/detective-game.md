@@ -3,7 +3,7 @@ layout: project
 title: "Detective Game Proof of Concept"
 channel: games
 year: 2023
-featured: false   # true = shows in Now Playing on the homepage
+featured: false   # true = big double-width card on My Work
 summary: "A Unity proof of concept where you investigate by photographing evidence, and what you show suspects changes what they say."
 role: "Environment, cameras, triggers, photo evidence system"
 tools: "Unity"

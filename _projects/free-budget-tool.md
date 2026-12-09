@@ -4,7 +4,7 @@ title: "Free Budget Tool: Know What's Left"
 channel: ai
 also: [design]   # extra channels this project also shows up under
 year: 2026
-featured: false   # true = shows in Now Playing on the homepage
+featured: false   # true = big double-width card on My Work
 summary: "A free budgeting tool for your phone. Set your month up once, log spending in a couple of taps, and always know what's left."
 role: "Idea, design, testing"
 tools: "Claude"

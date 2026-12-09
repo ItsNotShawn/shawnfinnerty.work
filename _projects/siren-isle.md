@@ -4,7 +4,7 @@ title: "Siren Isle"
 channel: games
 also: [photo-sound]   # extra channels this project also shows up under
 year: 2024
-featured: false   # true = shows in Now Playing on the homepage
+featured: false   # true = big double-width card on My Work
 summary: "A Lovecraftian horror game made with four friends for the RPG Maker Horror Game Jam #4. I made all the music and sound. We placed 9th overall."
 role: "Composer, sound design, co-writer"
 tools: "RPG Maker, Placeholder: your DAW"

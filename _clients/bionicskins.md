@@ -39,7 +39,7 @@ works:
       - Cut a 17-minute call down to the moments that tell the story, in two lengths: 3 minutes and 47 seconds
       - Laid clips of the patient over the interview, so you see what the family is describing
       - Added captions throughout
-      - The 47-second version above is the one made for AOPA
+      - The 47-second version above is the one made for AOPA's event in Las Vegas, where it was shown during a keynote
   - title: "Search and social audit"
     service: "Analytics & Business"
     year: 2026

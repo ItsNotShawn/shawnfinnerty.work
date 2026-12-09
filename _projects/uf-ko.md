@@ -3,7 +3,7 @@ layout: project
 title: "UF-KO"
 channel: games
 year: 2025
-featured: false   # true = shows in Now Playing on the homepage
+featured: false   # true = big double-width card on My Work
 summary: "Placeholder: one line on what UF-KO is and what makes it fun."
 role: "Placeholder: your role"
 tools: "Placeholder"

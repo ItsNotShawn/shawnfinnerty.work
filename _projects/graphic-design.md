@@ -3,7 +3,7 @@ layout: project
 title: "Graphic Design"
 channel: design
 year: 2025
-featured: false   # true = shows in Now Playing on the homepage
+featured: false   # true = big double-width card on My Work
 summary: "Placeholder: logos, posters, and branding work."
 role: "Graphic design"
 tools: "Placeholder: e.g. Illustrator, Photoshop"

@@ -4,7 +4,7 @@ title: "Resume Memory"
 channel: ai
 also: [design]   # extra channels this project also shows up under
 year: 2026
-featured: true   # true = shows in Now Playing on the homepage
+featured: true   # true = big double-width card on My Work
 summary: "A free tool that remembers your real work history and builds a resume for each job posting, using only facts you gave it."
 role: "Product design, development"
 tools: "Claude (Anthropic API), an AI coding agent, GitHub Pages"

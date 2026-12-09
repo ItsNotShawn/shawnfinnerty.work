@@ -4,7 +4,7 @@ title: "Guitar Pedal Design"
 channel: hardware
 also: [design]   # extra channels this project also shows up under
 year: 2026
-featured: true   # true = shows in Now Playing on the homepage
+featured: true   # true = big double-width card on My Work
 summary: "A guitar pedal that works like a modular synth: one LFO that can modulate parameters across a whole pedalboard."
 role: "Concept, design, electronics"
 tools: "Placeholder: e.g. KiCad, breadboarding, enclosure design"
