@@ -6,7 +6,7 @@ year: 2025
 featured: false   # true = big double-width card on My Work
 summary: "Original songs across rock and indie, electronic, and hip-hop, plus a few remakes."
 role: "Writing, production, mixing"
-tools: "Placeholder: your DAW and instruments"
+tools: "FL Studio, guitar, bass, keyboard"
 # image: /images/music/cover.jpg   # uncomment once you add a cover image
 ---
 
